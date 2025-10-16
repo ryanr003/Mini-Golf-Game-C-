@@ -1,0 +1,61 @@
+Mini Golf Terminal Game By: Ryan Riebesehl
+==========================================
+
+Description:  
+------------  
+This project implements a terminal-based mini golf game in C++. Players navigate through a series of increasingly difficult courses by aiming and striking the ball with directional inputs. Each course includes unique features like obstacles, water hazards, sand traps, and rough terrain. The objective is to complete all courses with the lowest possible score.
+
+Key Features:  
+-------------  
+- **Course Variety**:
+  - 5 distinct courses, each with a theme and layout:  
+    - *Straight Shooter*: Basic course with no obstacles.  
+    - *Obstacle Course*: Introduces walls and barriers.  
+    - *Water Hazard*: Includes water regions that reset the ball.  
+    - *Sand Trap*: Adds sand areas affecting ball physics.  
+    - *Pro Challenge*: A complex layout with narrow paths and rough terrain.
+
+- **Gameplay Mechanics**:
+  - User-based interaction; player inputs direction and power.
+  - Hazards like water penalize strokes and reset the ball.
+  - Ball movement is simulated with visual updates in the terminal.
+  - You have 8 strokes per course before you move onto the next course.
+  - As long as the golf ball (O) is 1.5 units or closer to the hole (H), the game will count it in.
+  - Game ends after all courses or user quits.
+
+- **User Commands**:
+  - `a`, `d`: Move ball left or right.
+  - `w`, `s`: Move ball up or down.
+  - `0`: No movement in that axis.
+  - `h`: Help menu.
+  - `q`: Quit game at any prompt.
+
+- **UI and Feedback**:
+  - ASCII-rendered courses.
+  - Visual updates of ball position and terrain.
+  - In-game prompts for direction, power, and status messages.
+  - Summary screen at game over.
+
+Relevant Classes & Methods:  
+---------------------------  
+- `MiniGolf`: Main game loop, course handling, user input, and rendering.
+  - `run()`: Controls game flow.
+  - `initializeCourses()`: Sets up all courses and obstacles.
+  - `processInput()`: Handles directional input and validates shots.
+  - `resetCourse()`, `showGameOver()`: Course transitions and endgame screen.
+
+- `Course`: Stores layout, start/end points, par, and theme.
+
+- `Ball`: Handles movement state, position, and status (in hole, in water, etc).
+
+Important Files:  
+----------------  
+- `main.cpp`: Game entry point, displays intro screen and starts the game.
+- `MiniGolf.h/.cpp`: Contains all gameplay logic and course management.
+- `Makefile`: Build configuration for compiling and running the game.
+
+How to Build/Run:  
+-----------------  
+make (ignore warnings)
+./minigolf
+make clean (when finished)

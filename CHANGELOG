@@ -1,0 +1,44 @@
+CHANGELOG (04/28/2025 - 05/08/2025):
+===================================
+
+04/28/2025 4:10 PM:
+- Created project skeleton for terminal-based Mini Golf game:
+  * Set up `main.cpp`, `MiniGolf.cpp`, and `MiniGolf.h` with class structure
+  * Added Makefile with targets for build, run, and clean
+  * Initialized game loop and welcome screen in `main`
+
+04/29/2025 6:00 PM:
+- Implemented course rendering and layout system:
+  * Defined `Course` class with layout, start, and goal positions
+  * Added multiple course layouts including obstacles and terrain types
+  * Integrated ASCII art and unique names for each course
+
+05/01/2025 2:45 PM:
+- Added core gameplay mechanics:
+  * Player input for direction and power
+  * Ball movement using velocity and angle
+  * Collision detection and terrain effects (water, sand, rough)
+
+05/03/2025 12:30 PM:
+- Introduced stroke system and scoring:
+  * Stroke count per hole and total game score tracking
+  * Implemented stroke penalties for water hazards
+  * Calculated course scores relative to par values
+
+05/05/2025 5:10 PM:
+- Enhanced player feedback and course flow:
+  * Added messages for hole completion and game over screen
+  * Displayed par comparisons and overall score summary
+  * Added prompts and validation for direction and power inputs
+
+05/07/2025 3:40 PM:
+- Polished user experience and added features:
+  * Help menu with instructions (`h` key)
+  * Graceful handling of invalid inputs and game quit command
+  * Clean screen redraws between shots and course changes
+
+05/08/2025 8:00 PM:
+- Final round of testing and tweaks:
+  * Fine-tuned course difficulty and starting positions
+  * Validated terrain behavior and shot limits
+  * Verified total score computation and final results
